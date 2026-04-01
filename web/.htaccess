@@ -1,0 +1,10 @@
+
+
+# 🔒 Restrict access to Ticket Checker Panel pages unless ticket checker is logged in
+<IfModule mod_rewrite.c>
+    RewriteCond %{REQUEST_FILENAME} -f
+    RewriteCond %{THE_REQUEST} "^(GET|POST)\s+/.*(CheckParking|ParkingLogs)\.php" [NC]
+    RewriteCond %{HTTP_COOKIE} !ticket_checker_logged_in=true [NC]
+    RewriteRule ^ - [F,L]
+</IfModule>
+

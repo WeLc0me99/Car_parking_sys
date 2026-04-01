@@ -1,0 +1,656 @@
+/********** Template CSS **********/
+.text-primary {
+    background: linear-gradient(135deg, #007bff, #4a00e0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+
+.fw-medium {
+    font-weight: 600 !important;
+}
+
+.back-to-top {
+    position: fixed;
+    display: none;
+    right: 45px;
+    bottom: 45px;
+    z-index: 99;
+}
+
+
+/*** Spinner ***/
+#spinner {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .5s ease-out, visibility 0s linear .5s;
+    z-index: 99999;
+}
+
+#spinner.show {
+    transition: opacity .5s ease-out, visibility 0s linear 0s;
+    visibility: visible;
+    opacity: 1;
+}
+
+
+/*** Button ***/
+.btn {
+    font-weight: 500;
+    text-transform: uppercase;
+    transition: .5s;
+}
+
+/*** Gradient Primary Button ***/
+.btn.btn-primary {
+    background: linear-gradient(135deg, #007bff, #4a00e0);
+    border: none;
+    color: #FFFFFF;
+    font-weight: 500;
+    text-transform: uppercase;
+    transition: 0.5s;
+   
+}
+.custom-gradient-btn {
+    background: linear-gradient(135deg, #537bff, #0789fa30);
+    border: none;
+    color: #ffffff;
+    font-weight: 500;
+    text-transform: uppercase;
+    transition: 0.5s;
+}
+
+.custom-gradient-btn:hover {
+    background: linear-gradient(135deg, #7e27b19d, #27036f);
+    color: #ffffff;
+    border: none;
+}
+/* When selected (checked) */
+input[type="radio"]:checked + .custom-gradient-btn {
+    background: linear-gradient(135deg, #7e27b19d, #27036f);
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
+    color: #fff;
+    border: none;
+  }
+/* Ensure the button has the same focus effect as inputs */
+.btn.btn-primary:focus, 
+.btn.btn-primary:active:focus {
+    border-color: #4a00e0 !important; /* Blue border when focused */
+    box-shadow: 0 0 0 0.15rem rgba(74, 0, 224, 0.25) !important; /* Subtle glow effect */
+    outline: none !important; /* Remove the default outline */
+}
+
+
+.btn.btn-primary:hover {
+    background: linear-gradient(135deg, #0030b3, #240a50e2); /* optional darker hover */
+    color: #ffffff;
+    
+}
+
+
+
+.btn-square {
+    width: 38px;
+    height: 38px;
+}
+
+.btn-sm-square {
+    width: 32px;
+    height: 32px;
+}
+
+.btn-lg-square {
+    width: 48px;
+    height: 48px;
+}
+
+.btn-square,
+.btn-sm-square,
+.btn-lg-square {
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: normal;
+    border-radius: 2px;
+}
+
+.btn-outline-gradient {
+    color: #007bff; /* fallback text color */
+    border: 2px solid;
+    border-image: linear-gradient(135deg, #007bff, #4a00e0);
+    border-image-slice: 1;
+    background-color: transparent;
+    transition: all 0.7s ease;
+    box-shadow: none;
+}
+
+.btn-outline-gradient:hover {
+    background: linear-gradient(135deg, #007bff, #4a00e0);
+    color: #fff;
+    border: 2px solid transparent;
+    
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); /* soft shadow */
+}
+
+.link-gradient {
+    background: linear-gradient(135deg, #007bff, #4a00e0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.link-gradient:hover {
+    background: linear-gradient(135deg, #0056b3, #3a00b0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-decoration: underline;
+}
+
+
+/*** Navbar ***/
+.navbar .dropdown-toggle::after {
+    border: none;
+    content: "\f107";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+.navbar-light .navbar-nav .nav-link {
+    margin-right: 30px;
+    padding: 25px 0;
+    font-size: 15px;
+    text-transform: uppercase;
+    outline: none;
+    font-weight: 500;
+    
+    /* Gradient text */
+    background: linear-gradient(135deg, #007bff, #4a00e0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: 0.3s ease;
+}
+.navbar-light .navbar-nav .nav-link {
+    margin-right: 30px;
+    padding: 25px 0;
+    font-size: 15px;
+    text-transform: uppercase;
+    font-weight: 500;
+    background: linear-gradient(135deg, #007bff, #4a00e0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    position: relative; /* Required for underline */
+    transition: color 0.3s ease;
+}
+
+/* Hover state for text */
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link.active {
+    background: linear-gradient(135deg, #0056b3, #3a00b0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Animated underline */
+.navbar-light .navbar-nav .nav-link::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: 15px; /* Adjust based on your padding */
+    width: 0;
+    height: 2px;
+    background: linear-gradient(135deg, #0056b3, #3a00b0);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+/* Expand underline on hover */
+.navbar-light .navbar-nav .nav-link:hover::after,
+.navbar-light .navbar-nav .nav-link.active::after {
+    width: 70%; /* Adjust the underline width */
+}
+
+
+@media (max-width: 991.98px) {
+    .navbar-light .navbar-nav .nav-link  {
+        margin-right: 0;
+        padding: 10px 0;
+    }
+
+    .navbar-light .navbar-nav {
+        border-top: 1px solid #EEEEEE;
+    }
+}
+
+.navbar-light .navbar-brand,
+.navbar-light a.btn {
+    height: 75px;
+}
+
+/* ✅ Keep navbar background white */
+.navbar-light {
+    background-color: #ffffff !important;
+}
+
+.navbar-light.sticky-top {
+    top: -100px;
+    transition: .5s;
+    background-color: #ffffff !important;
+}
+
+@media (min-width: 992px) {
+    .navbar .nav-item .dropdown-menu {
+        display: block;
+        border: none;
+        margin-top: 0;
+        top: 150%;
+        opacity: 0;
+        visibility: hidden;
+        transition: .5s;
+    }
+
+    .navbar .nav-item:hover .dropdown-menu {
+        top: 100%;
+        visibility: visible;
+        transition: .5s;
+        opacity: 1;
+    }
+}
+
+/*** Header ***/
+.carousel-caption {
+   top: 0;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0, 0, 0, .7);
+    z-index: 1;
+    opacity: 0; /* Start with the caption hidden */
+    transition: opacity 0.5s ease-in-out; /* Smooth fade-in effect */
+    
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    z-index: 2; /* Ensure arrows stay above the images */
+    width: 3%;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 3rem;
+    height: 3rem;
+}
+
+/* Ensure consistent height for carousel items */
+#header-carousel .carousel-item {
+    position: relative;
+    min-height: 450px; /* Adjust as needed */
+}
+
+#header-carousel .carousel-item img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Fade in caption when active */
+#header-carousel .carousel-item.active .carousel-caption {
+    opacity: 1;
+}
+
+/* Animation for h2 and p */
+.carousel-item .carousel-caption h2 {
+    opacity: 0;
+    transform: translateY(-20px); /* Start off-screen */
+    animation: fadeInUp 1s forwards; /* Animate h2 */
+}
+
+.carousel-item .carousel-caption p {
+    opacity: 0;
+    transform: translateY(20px); /* Start below */
+    animation: fadeInUp 2s forwards;
+    animation-delay: 0.9s; /* Delay p until after h2 */
+}
+
+/* Animation definitions */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px); /* Starts offscreen */
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0); /* End position */
+    }
+}
+
+@media (max-width: 768px) {
+    #header-carousel .carousel-item {
+        position: relative;
+        min-height: 450px;
+    }
+
+    #header-carousel .carousel-item img {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+.page-header {
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.page-header-inner {
+    background: rgba(0, 0, 0, .7);
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    color: var(--light);
+}
+
+
+/*** Facts ***/
+.fact {
+    background: linear-gradient(rgba(0, 0, 0, .7), rgba(0, 0, 0, .7)), url(../web/img/ai.png);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+/*** Service ***/
+.service .nav .nav-link {
+    background: var(--light);
+    transition: .5s;
+}
+
+.service .nav .nav-link.active {
+    background: var(--primary);
+}
+
+.service .nav .nav-link.active h4 {
+    color: #FFFFFF !important;
+}
+
+
+/*** Booking ***/
+.booking {
+    background: linear-gradient(rgba(0, 0, 0, .7), rgba(0, 0, 0, .7)), url(../img/carousel-bg-2.jpg) center center no-repeat;
+    background-size: cover;
+}
+
+.bootstrap-datetimepicker-widget.bottom {
+    top: auto !important;
+}
+
+.bootstrap-datetimepicker-widget .table * {
+    border-bottom-width: 0px;
+}
+
+.bootstrap-datetimepicker-widget .table th {
+    font-weight: 500;
+}
+
+.bootstrap-datetimepicker-widget.dropdown-menu {
+    padding: 10px;
+    border-radius: 2px;
+}
+
+.bootstrap-datetimepicker-widget table td.active,
+.bootstrap-datetimepicker-widget table td.active:hover {
+    background: var(--primary);
+}
+
+.bootstrap-datetimepicker-widget table td.today::before {
+    border-bottom-color: var(--primary);
+}
+
+
+/*** Team ***/
+.team-item .team-overlay {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary);
+    transform: scale(0);
+    transition: .5s;
+}
+
+.team-item:hover .team-overlay {
+    transform: scale(1);
+}
+
+.team-item .team-overlay .btn {
+    color: var(--primary);
+    background: #FFFFFF;
+}
+
+.team-item .team-overlay .btn:hover {
+    color: #FFFFFF;
+    background: var(--secondary)
+}
+
+
+/*** Testimonial ***/
+.testimonial-carousel .owl-item .testimonial-text,
+.testimonial-carousel .owl-item.center .testimonial-text * {
+    transition: .5s;
+}
+
+.testimonial-carousel .owl-item.center .testimonial-text {
+    background: var(--primary) !important;
+}
+
+.testimonial-carousel .owl-item.center .testimonial-text * {
+    color: #FFFFFF !important;
+}
+
+.testimonial-carousel .owl-dots {
+    margin-top: 24px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.testimonial-carousel .owl-dot {
+    position: relative;
+    display: inline-block;
+    margin: 0 5px;
+    width: 15px;
+    height: 15px;
+    border: 1px solid #CCCCCC;
+    transition: .5s;
+}
+
+.testimonial-carousel .owl-dot.active {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+
+/*** Footer ***/
+.footer {
+    background: linear-gradient(rgba(0, 0, 0, .9), rgba(0, 0, 0, .9)), url(../img/24_Hours.jpg) ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+    background-position: center center;
+}
+
+
+.footer .btn.btn-social {
+    margin-right: 5px;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--light);
+    border: 1px solid #FFFFFF;
+    border-radius: 35px;
+    transition: .3s;
+}
+
+.footer .btn.btn-social:hover {
+    color: var(--primary);
+}
+
+.footer .btn.btn-link {
+    display: block;
+    margin-bottom: 5px;
+    padding: 0;
+    text-align: left;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: normal;
+    text-transform: capitalize;
+    transition: .3s;
+}
+
+.footer .btn.btn-link::before {
+    position: relative;
+    content: "\f105";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    margin-right: 10px;
+}
+
+.footer .btn.btn-link:hover {
+    letter-spacing: 1px;
+    box-shadow: none;
+}
+
+.footer .copyright {
+    padding: 25px 0;
+    font-size: 15px;
+    border-top: 1px solid rgba(256, 256, 256, .1);
+}
+
+.footer .copyright a {
+    color: var(--light);
+}
+
+.footer .footer-menu a {
+    margin-right: 15px;
+    padding-right: 15px;
+    border-right: 1px solid rgba(255, 255, 255, .3);
+}
+
+.footer .footer-menu a:last-child {
+    margin-right: 0;
+    padding-right: 0;
+    border-right: none;
+}
+
+/* Darker style for the booked (disabled) radio buttons */
+.form-check-input.booked-slot {
+    background-color: #71400b; /* Bootstrap's dark color */
+    border-color: #ced2d6;
+    cursor: not-allowed;
+  }
+  .form-check-input.booked-slot:disabled {
+    opacity: 1;
+    pointer-events: none;
+  }
+  .btn.disabled {
+    pointer-events: none;
+    opacity: 1; /* Make sure it's fully visible even when disabled */
+  }
+  .floor-divider {
+    height: 2px;
+    background-color: #dee2e6;
+    border-radius: 1px;
+  }
+/* Glassmorphism Card Style */
+.glass-card {
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 30px;
+    transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+    background: rgba(255, 255, 255, 0.25);
+}
+
+
+.booked-slot {
+    cursor: not-allowed !important;
+    position: relative;
+}
+
+/* 🚫 Icon appears when hovering booked slots */
+.booked-slot::after {
+    content: "🚫";
+    position: absolute;
+    top: 6px;
+    right: 10px;
+    font-size: 1rem;
+    color: #fff;
+    opacity: 0.8;
+    pointer-events: none; /* Icon doesn't block clicks */
+}
+
+/* Booked (disabled) slots - Mobile */
+.booked-slot-mobile {
+    position: relative;
+    cursor: not-allowed !important;
+}
+
+/* 🚫 icon on hover */
+.booked-slot-mobile::after {
+    content: "🚫";
+    position: absolute;
+    top: 6px;
+    right: 8px;
+    font-size: 1rem;
+    color: #fff;
+    opacity: 0.8;
+    pointer-events: none;
+}
+.support-ribbon {
+    background: linear-gradient(to right, #f8f9fa, #e9ecef);
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+.support-ribbon-wrapper {
+    position: relative;
+    height: 40px;
+}
+
+.support-ribbon-text {
+    white-space: nowrap;
+    display: inline-block;
+    padding-left: 100%;
+    animation: ribbon-scroll 20s linear infinite;
+    font-size: 0.95rem;
+    font-weight: 500;
+    min-width: 230%;
+}
+
+@keyframes ribbon-scroll {
+    0% {
+        transform: translateX(0%);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
